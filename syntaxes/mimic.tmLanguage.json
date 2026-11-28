@@ -148,6 +148,20 @@
     "declaration": {
       "patterns": [
         {
+          "match": "(?:\\b(const)\\b|(≝))\\s*([A-Za-z_][A-Za-z0-9_]*)",
+          "captures": {
+            "1": {
+              "name": "storage.type.const.mimic"
+            },
+            "2": {
+              "name": "storage.type.const.mimic"
+            },
+            "3": {
+              "name": "variable.other.constant.mimic"
+            }
+          }
+        },
+        {
           "match": "(?:\\b(fn)\\b|(ƒ))\\s*([A-Za-z_][A-Za-z0-9_]*)",
           "captures": {
             "1": {
@@ -307,11 +321,11 @@
         },
         {
           "name": "keyword.control.mimic",
-          "match": "\\b(if|else|match|return|arms|with|while|for|in|break)\\b"
+          "match": "\\b(if|else|match|return|arms|with|while|for|in|break|const)\\b"
         },
         {
           "name": "keyword.control.mimic",
-          "match": "⋔|⍰|⋄|⏎|⊨|⊕|⟳|↯"
+          "match": "⋔|⍰|⋄|⏎|⊨|⊕|⟳|↯|≝"
         },
         {
           "name": "storage.modifier.mimic",

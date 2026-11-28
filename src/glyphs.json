@@ -434,6 +434,13 @@
     "doc": "a loop over a range or a list (∀ i in 0 ‥ n { … }); a property test's inputs (⊢ \"…\" ∀ x: i64 { … })"
   },
   {
+    "glyph": "≝",
+    "word": "const",
+    "digraph": "\\c",
+    "kind": "syntax",
+    "doc": "≝ width: f64 = 80.0  (a module-level constant)"
+  },
+  {
     "glyph": "⟳",
     "word": "while",
     "digraph": "\\O",
