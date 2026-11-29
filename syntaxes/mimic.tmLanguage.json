@@ -321,7 +321,7 @@
         },
         {
           "name": "keyword.control.mimic",
-          "match": "\\b(if|else|match|return|arms|with|while|for|in|break|const)\\b"
+          "match": "\\b(if|else|match|return|arms|with|while|for|in|break|const|struct)\\b"
         },
         {
           "name": "keyword.control.mimic",
